@@ -1,0 +1,23 @@
+{
+  "name": "module-8",
+  "version": "1.0.0",
+  "description": "To use foundry upgrades, we need to install the following OpenZeppelin packages: @openzeppelin/contracts, @openzeppelin/contracts-upgradeable, @openzeppelin/foundry-upgrades, and @openzeppelin/upgrades-core.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "@rashiop",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "@openzeppelin/contracts-upgradeable": "^5.6.1",
+    "@openzeppelin/foundry-upgrades": "^0.4.0",
+    "@openzeppelin/upgrades-core": "^1.44.2"
+  }
+}

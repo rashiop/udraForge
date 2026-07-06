@@ -1,0 +1,28 @@
+# Compiler files
+cache/
+out/
+
+# Broadcast logs
+broadcast/
+ethernaut/broadcast/
+
+# Dotenv file
+.env
+
+# Tooling / local config
+.DS_Store
+.claude/
+CLAUDE.md
+node_modules/
+
+# Plans / notes
+plan/
+
+# Docs / notes
+DECISION.md
+DECISIONS.md
+decisions.md
+module-7/
+
+# Dependencies
+lib/**
